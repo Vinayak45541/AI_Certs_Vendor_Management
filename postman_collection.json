@@ -1,0 +1,69 @@
+{
+ "info": {
+  "name": "Vendor Management API",
+  "_postman_id": "12345678-abcd",
+  "description": "API collection for Vendor Product Course Certification system",
+  "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+ },
+ "item": [
+  {
+   "name": "Create Vendor",
+   "request": {
+    "method": "POST",
+    "header": [
+     {
+      "key": "Content-Type",
+      "value": "application/json"
+     }
+    ],
+    "body": {
+     "mode": "raw",
+     "raw": "{\n \"name\": \"AWS\",\n \"code\": \"AWS001\",\n \"description\": \"Cloud vendor\"\n}"
+    },
+    "url": {
+     "raw": "http://127.0.0.1:8000/api/vendors/",
+     "protocol": "http",
+     "host": ["127","0","0","1"],
+     "port": "8000",
+     "path": ["api","vendors",""]
+    }
+   }
+  },
+  {
+   "name": "Get Vendors",
+   "request": {
+    "method": "GET",
+    "url": {
+     "raw": "http://127.0.0.1:8000/api/vendors/",
+     "protocol": "http",
+     "host": ["127","0","0","1"],
+     "port": "8000",
+     "path": ["api","vendors",""]
+    }
+   }
+  },
+  {
+   "name": "Create Product",
+   "request": {
+    "method": "POST",
+    "header": [
+     {
+      "key": "Content-Type",
+      "value": "application/json"
+     }
+    ],
+    "body": {
+     "mode": "raw",
+     "raw": "{\n \"name\": \"AWS Cloud\",\n \"code\": \"PROD001\"\n}"
+    },
+    "url": {
+     "raw": "http://127.0.0.1:8000/api/products/",
+     "protocol": "http",
+     "host": ["127","0","0","1"],
+     "port": "8000",
+     "path": ["api","products",""]
+    }
+   }
+  }
+ ]
+}
